@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Presentation | SOLVERS-LANCE</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #101b31, #1B2A4A, #101827);
+      font-family: Arial, sans-serif;
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 25px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1000px;
+      text-align: center;
+    }
+
+    .brand {
+      margin-bottom: 35px;
+    }
+
+    .brand h1 {
+      font-size: 32px;
+      letter-spacing: 3px;
+      color: #B8924A;
+      margin-bottom: 10px;
+    }
+
+    .brand p {
+      color: #d6dce7;
+      font-size: 13px;
+      letter-spacing: 2px;
+    }
+
+    .gold-line {
+      width: 65px;
+      height: 3px;
+      background: #B8924A;
+      margin: 18px auto;
+      border-radius: 5px;
+    }
+
+    .heading {
+      margin-bottom: 25px;
+    }
+
+    .heading h2 {
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+
+    .heading p {
+      color: #b8c1d1;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .video-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(184,146,74,0.5);
+      border-radius: 18px;
+      padding: 12px;
+      box-shadow: 0 15px 45px rgba(0,0,0,0.4);
+    }
+
+    video {
+      display: block;
+      width: 100%;
+      border-radius: 12px;
+      outline: none;
+      background: #000;
+    }
+
+    .footer {
+      margin-top: 30px;
+      color: #aeb8c9;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    .footer strong {
+      color: #B8924A;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 15px;
+      }
+
+      .brand h1 {
+        font-size: 25px;
+      }
+
+      .heading h2 {
+        font-size: 21px;
+      }
+
+      .heading p {
+        font-size: 13px;
+      }
+
+      .video-card {
+        padding: 7px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <header class="brand">
+      <h1>SOLVERS-LANCE</h1>
+      <p>FREELANCE SOFTWARE & DIGITAL SOLUTIONS</p>
+      <div class="gold-line"></div>
+    </header>
+
+    <section class="heading">
+      <h2>Project Video Presentation</h2>
+      <p>
+        Explore our software solution through the video below.
+        Thank you for your time and interest.
+      </p>
+    </section>
+
+    <div class="video-card">
+      <video id="myVideo"
+             controls
+             playsinline
+             controlsList="nodownload">
+        <source src="installment.mp4" type="video/mp4">
+        Your browser does not support video playback.
+      </video>
+    </div>
+
+    <footer class="footer">
+      <p>Designed & Presented by</p>
+      <strong>SOLVERS-LANCE</strong>
+      <p>Code. Data. Growth.</p>
+    </footer>
+
+  </div>
+
+  <script>
+    const video = document.getElementById('myVideo');
+
+    video.addEventListener('contextmenu', function(e) {
+      e.preventDefault();
+    });
+  </script>
+
+</body>
+</html>
